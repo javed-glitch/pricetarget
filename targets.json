@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:27:27.466235+00:00",
+  "updatedAt": "2026-12-02T15:19:32.140995+00:00",
   "targets": {
     "TSLA": {
       "target": 421.98,
@@ -44,7 +44,7 @@
       "numAnalysts": 45
     },
     "AVGO": {
-      "target": 522.22,
+      "target": 521.05,
       "high": 660.0,
       "low": 398.47,
       "numAnalysts": 47
@@ -56,22 +56,58 @@
       "numAnalysts": 54
     },
     "APP": {
-      "target": 459.27,
+      "target": 462.11,
       "high": 600.0,
       "low": 347.0,
-      "numAnalysts": 31
+      "numAnalysts": 32
     },
     "BE": {
-      "target": 279.31,
+      "target": 278.73,
       "high": 380.0,
       "low": 102.0,
       "numAnalysts": 26
     },
     "MRVL": {
-      "target": 285.94,
+      "target": 281.2,
       "high": 450.0,
       "low": 170.0,
       "numAnalysts": 39
+    },
+    "CRDO": {
+      "target": 256.68,
+      "high": 310.0,
+      "low": 140.0,
+      "numAnalysts": 19
+    },
+    "AMSC": {
+      "target": 50.75,
+      "high": 54.0,
+      "low": 48.0,
+      "numAnalysts": 4
+    },
+    "CBRS": {
+      "target": 210.18,
+      "high": 280.0,
+      "low": 155.0,
+      "numAnalysts": 11
+    },
+    "PAYS": {
+      "target": 14.81,
+      "high": 15.25,
+      "low": 14.0,
+      "numAnalysts": 4
+    },
+    "COCO": {
+      "target": 79.1,
+      "high": 90.0,
+      "low": 65.0,
+      "numAnalysts": 10
+    },
+    "MLI": {
+      "target": 78.0,
+      "high": 80.0,
+      "low": 76.0,
+      "numAnalysts": 2
     }
   }
 }
