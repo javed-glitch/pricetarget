@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:19:04.891539+00:00",
+  "updatedAt": "2026-12-04T14:50:49.944842+00:00",
   "targets": {
     "TSLA": {
       "target": 421.98,
@@ -20,13 +20,13 @@
       "numAnalysts": 58
     },
     "ZETA": {
-      "target": 40.14,
+      "target": 42.57,
       "high": 55.0,
       "low": 33.0,
       "numAnalysts": 14
     },
     "AMAT": {
-      "target": 557.37,
+      "target": 553.6,
       "high": 900.0,
       "low": 358.0,
       "numAnalysts": 35
@@ -38,13 +38,13 @@
       "numAnalysts": 49
     },
     "MU": {
-      "target": 1503.02,
+      "target": 1499.69,
       "high": 3000.0,
       "low": 361.0,
       "numAnalysts": 45
     },
     "AVGO": {
-      "target": 521.05,
+      "target": 519.17,
       "high": 660.0,
       "low": 398.47,
       "numAnalysts": 47
