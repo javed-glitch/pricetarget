@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T15:39:36.430413+00:00",
+  "updatedAt": "2026-12-08T18:25:04.660900+00:00",
   "targets": {
     "TSLA": {
-      "target": 422.71,
+      "target": 420.51,
       "high": 600.0,
       "low": 128.11,
       "numAnalysts": 41
@@ -14,7 +14,7 @@
       "numAnalysts": 31
     },
     "NVDA": {
-      "target": 239.11,
+      "target": 236.59,
       "high": 369.0,
       "low": 130.0,
       "numAnalysts": 58
@@ -26,9 +26,9 @@
       "numAnalysts": 14
     },
     "AMAT": {
-      "target": 553.6,
+      "target": 557.43,
       "high": 900.0,
-      "low": 358.0,
+      "low": 370.0,
       "numAnalysts": 35
     },
     "AMD": {
@@ -38,13 +38,13 @@
       "numAnalysts": 49
     },
     "MU": {
-      "target": 1499.69,
+      "target": 1472.8,
       "high": 3000.0,
       "low": 361.0,
       "numAnalysts": 45
     },
     "AVGO": {
-      "target": 519.17,
+      "target": 516.62,
       "high": 660.0,
       "low": 398.47,
       "numAnalysts": 47
@@ -56,8 +56,8 @@
       "numAnalysts": 54
     },
     "APP": {
-      "target": 462.11,
-      "high": 600.0,
+      "target": 463.83,
+      "high": 655.0,
       "low": 347.0,
       "numAnalysts": 32
     },
