@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T18:25:04.660900+00:00",
+  "updatedAt": "2026-12-09T20:57:45.856034+00:00",
   "targets": {
     "TSLA": {
-      "target": 420.51,
+      "target": 409.74,
       "high": 600.0,
       "low": 128.11,
-      "numAnalysts": 41
+      "numAnalysts": 42
     },
     "PLTR": {
       "target": 223.06,
@@ -38,7 +38,7 @@
       "numAnalysts": 49
     },
     "MU": {
-      "target": 1472.8,
+      "target": 1450.58,
       "high": 3000.0,
       "low": 361.0,
       "numAnalysts": 45
@@ -50,16 +50,16 @@
       "numAnalysts": 47
     },
     "GOOGL": {
-      "target": 394.39,
+      "target": 392.67,
       "high": 500.0,
       "low": 300.0,
-      "numAnalysts": 54
+      "numAnalysts": 55
     },
     "APP": {
-      "target": 463.83,
+      "target": 466.44,
       "high": 655.0,
       "low": 347.0,
-      "numAnalysts": 32
+      "numAnalysts": 33
     },
     "BE": {
       "target": 278.73,
@@ -68,13 +68,13 @@
       "numAnalysts": 26
     },
     "MRVL": {
-      "target": 256.05,
+      "target": 254.33,
       "high": 370.0,
       "low": 145.0,
       "numAnalysts": 38
     },
     "CRDO": {
-      "target": 213.1,
+      "target": 206.59,
       "high": 310.0,
       "low": 125.0,
       "numAnalysts": 19
@@ -86,10 +86,10 @@
       "numAnalysts": 4
     },
     "CBRS": {
-      "target": 210.18,
+      "target": 200.92,
       "high": 280.0,
-      "low": 155.0,
-      "numAnalysts": 11
+      "low": 105.0,
+      "numAnalysts": 13
     },
     "PAYS": {
       "target": 14.81,
