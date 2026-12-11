@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:42:23.826314+00:00",
+  "updatedAt": "2026-12-11T23:29:32.899162+00:00",
   "targets": {
     "TSLA": {
       "target": 409.74,
@@ -14,8 +14,8 @@
       "numAnalysts": 31
     },
     "NVDA": {
-      "target": 235.63,
-      "high": 369.0,
+      "target": 232.6,
+      "high": 350.0,
       "low": 130.0,
       "numAnalysts": 59
     },
@@ -26,37 +26,37 @@
       "numAnalysts": 14
     },
     "AMAT": {
-      "target": 557.14,
+      "target": 555.57,
       "high": 900.0,
       "low": 370.0,
       "numAnalysts": 35
     },
     "AMD": {
-      "target": 646.82,
+      "target": 646.19,
       "high": 1250.0,
       "low": 500.0,
       "numAnalysts": 49
     },
     "MU": {
-      "target": 1450.58,
+      "target": 1431.69,
       "high": 3000.0,
       "low": 361.0,
       "numAnalysts": 45
     },
     "AVGO": {
-      "target": 507.43,
-      "high": 660.0,
+      "target": 503.88,
+      "high": 690.0,
       "low": 350.0,
       "numAnalysts": 47
     },
     "GOOGL": {
-      "target": 392.67,
+      "target": 392.16,
       "high": 500.0,
       "low": 300.0,
       "numAnalysts": 55
     },
     "APP": {
-      "target": 466.44,
+      "target": 470.22,
       "high": 655.0,
       "low": 347.0,
       "numAnalysts": 33
@@ -74,10 +74,10 @@
       "numAnalysts": 38
     },
     "CRDO": {
-      "target": 206.59,
+      "target": 202.86,
       "high": 310.0,
       "low": 125.0,
-      "numAnalysts": 19
+      "numAnalysts": 20
     },
     "AMSC": {
       "target": 50.75,
