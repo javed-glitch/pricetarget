@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T22:10:10.446405+00:00",
+  "updatedAt": "2026-12-13T21:35:02.113162+00:00",
   "targets": {
     "TSLA": {
-      "target": 409.74,
+      "target": 408.23,
       "high": 600.0,
       "low": 128.11,
-      "numAnalysts": 42
+      "numAnalysts": 43
     },
     "PLTR": {
       "target": 223.06,
@@ -38,7 +38,7 @@
       "numAnalysts": 49
     },
     "MU": {
-      "target": 1431.69,
+      "target": 1420.58,
       "high": 3000.0,
       "low": 361.0,
       "numAnalysts": 45
