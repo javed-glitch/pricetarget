@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T01:41:58.129506+00:00",
+  "updatedAt": "2026-12-16T02:19:21.527931+00:00",
   "targets": {
     "TSLA": {
       "target": 406.72,
@@ -44,13 +44,13 @@
       "numAnalysts": 45
     },
     "AVGO": {
-      "target": 503.13,
+      "target": 502.07,
       "high": 690.0,
       "low": 350.0,
       "numAnalysts": 47
     },
     "GOOGL": {
-      "target": 392.16,
+      "target": 392.34,
       "high": 500.0,
       "low": 300.0,
       "numAnalysts": 55
