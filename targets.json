@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:14:09.450539+00:00",
+  "updatedAt": "2026-12-17T13:03:09.271184+00:00",
   "targets": {
     "TSLA": {
       "target": 406.72,
@@ -8,7 +8,7 @@
       "numAnalysts": 43
     },
     "PLTR": {
-      "target": 223.06,
+      "target": 222.58,
       "high": 274.0,
       "low": 80.0,
       "numAnalysts": 31
@@ -56,10 +56,10 @@
       "numAnalysts": 55
     },
     "APP": {
-      "target": 476.29,
+      "target": 478.45,
       "high": 655.0,
       "low": 347.0,
-      "numAnalysts": 33
+      "numAnalysts": 34
     },
     "BE": {
       "target": 278.73,
@@ -86,10 +86,10 @@
       "numAnalysts": 4
     },
     "CBRS": {
-      "target": 200.92,
+      "target": 197.29,
       "high": 280.0,
       "low": 105.0,
-      "numAnalysts": 13
+      "numAnalysts": 14
     },
     "PAYS": {
       "target": 14.81,
