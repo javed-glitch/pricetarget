@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:03:09.271184+00:00",
+  "updatedAt": "2026-12-18T12:44:35.829246+00:00",
   "targets": {
     "TSLA": {
       "target": 406.72,
@@ -26,8 +26,8 @@
       "numAnalysts": 14
     },
     "AMAT": {
-      "target": 549.54,
-      "high": 900.0,
+      "target": 543.11,
+      "high": 800.0,
       "low": 370.0,
       "numAnalysts": 35
     },
@@ -38,7 +38,7 @@
       "numAnalysts": 49
     },
     "MU": {
-      "target": 1394.58,
+      "target": 1352.8,
       "high": 3000.0,
       "low": 361.0,
       "numAnalysts": 45
@@ -50,13 +50,13 @@
       "numAnalysts": 47
     },
     "GOOGL": {
-      "target": 392.34,
+      "target": 391.43,
       "high": 500.0,
       "low": 300.0,
       "numAnalysts": 55
     },
     "APP": {
-      "target": 478.45,
+      "target": 487.16,
       "high": 655.0,
       "low": 347.0,
       "numAnalysts": 34
@@ -98,10 +98,10 @@
       "numAnalysts": 4
     },
     "COCO": {
-      "target": 79.1,
+      "target": 79.27,
       "high": 90.0,
       "low": 65.0,
-      "numAnalysts": 10
+      "numAnalysts": 11
     },
     "MLI": {
       "target": 78.0,
