@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:06:15.388624+00:00",
+  "updatedAt": "2026-12-20T12:15:02.623918+00:00",
   "targets": {
     "TSLA": {
       "target": 406.91,
@@ -38,7 +38,7 @@
       "numAnalysts": 49
     },
     "MU": {
-      "target": 1312.91,
+      "target": 1298.69,
       "high": 3000.0,
       "low": 361.0,
       "numAnalysts": 45
