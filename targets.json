@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:48:09.012641+00:00",
+  "updatedAt": "2026-12-24T13:52:22.062848+00:00",
   "targets": {
     "TSLA": {
       "target": 407.37,
@@ -14,10 +14,10 @@
       "numAnalysts": 33
     },
     "NVDA": {
-      "target": 231.21,
-      "high": 350.0,
+      "target": 233.39,
+      "high": 360.0,
       "low": 135.0,
-      "numAnalysts": 58
+      "numAnalysts": 59
     },
     "ZETA": {
       "target": 43.29,
@@ -62,10 +62,10 @@
       "numAnalysts": 34
     },
     "BE": {
-      "target": 278.73,
-      "high": 380.0,
+      "target": 274.68,
+      "high": 354.0,
       "low": 102.0,
-      "numAnalysts": 26
+      "numAnalysts": 25
     },
     "MRVL": {
       "target": 254.86,
