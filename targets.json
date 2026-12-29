@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:38:35.612490+00:00",
+  "updatedAt": "2026-12-29T14:59:48.906555+00:00",
   "targets": {
     "TSLA": {
       "target": 407.37,
@@ -50,7 +50,7 @@
       "numAnalysts": 47
     },
     "GOOGL": {
-      "target": 391.76,
+      "target": 393.44,
       "high": 500.0,
       "low": 300.0,
       "numAnalysts": 56
