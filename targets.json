@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:59:48.906555+00:00",
+  "updatedAt": "2026-12-30T14:18:46.840112+00:00",
   "targets": {
     "TSLA": {
       "target": 407.37,
@@ -14,7 +14,7 @@
       "numAnalysts": 33
     },
     "NVDA": {
-      "target": 233.39,
+      "target": 231.9,
       "high": 360.0,
       "low": 135.0,
       "numAnalysts": 59
