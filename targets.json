@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:31:22.300519+00:00",
+  "updatedAt": "2027-01-01T14:57:19.777930+00:00",
   "targets": {
     "TSLA": {
       "target": 407.37,
@@ -32,22 +32,22 @@
       "numAnalysts": 35
     },
     "AMD": {
-      "target": 643.33,
+      "target": 644.24,
       "high": 1250.0,
       "low": 500.0,
-      "numAnalysts": 49
+      "numAnalysts": 48
     },
     "MU": {
-      "target": 1287.37,
-      "high": 3000.0,
+      "target": 1249.31,
+      "high": 2000.0,
       "low": 361.0,
-      "numAnalysts": 46
+      "numAnalysts": 45
     },
     "AVGO": {
-      "target": 502.07,
+      "target": 504.28,
       "high": 690.0,
       "low": 350.0,
-      "numAnalysts": 47
+      "numAnalysts": 46
     },
     "GOOGL": {
       "target": 393.44,
